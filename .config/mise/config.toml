@@ -53,6 +53,12 @@ minimum_release_age_excludes = ["claude"]
 # .claude/settings.json, which Claude Code would load as this repo's project settings
 "~/.claude/settings.json/tmux-agent-state" = { source = "~/.dotfiles/.claude/settings.shared.json", merge = true }
 
+# second merge block into the same settings.json: no Co-Authored-By trailer,
+# "Generated with Claude Code" line or session link in commits/PRs. kept in
+# its own source file (and so its own merge id) rather than folded into
+# settings.shared.json, which is just the tmux-agent-state hooks
+"~/.claude/settings.json/attribution" = { source = "~/.dotfiles/.claude/settings.attribution.json", merge = true }
+
 # unlike bat/atuin/ghostty, gitconfig and lazygit pull in their private
 # dracula-pro theme file via their own native include/merge mechanism
 # ([include] path=, LG_CONFIG_FILE) rather than filesystem symlink-each,
