@@ -30,6 +30,13 @@ minimum_release_age_excludes = ["claude"]
 "~/.config/nvim" = {}
 "~/.config/ripgrep" = {}
 
+# makes IntoneMono Nerd Font the default `monospace` font for anything that
+# goes through fontconfig (browsers, GTK, most editors), and redirects apps
+# that hardcode Source Code Pro or Go Mono to it. a single conf.d drop-in
+# rather than ~/.config/fontconfig as a whole, so a machine can still keep
+# its own fonts.conf. a no-op on macOS outside Homebrew's fontconfig users
+"~/.config/fontconfig/conf.d/60-intone-mono.conf" = {}
+
 # just this one hook script, not all of ~/.claude: the rest of it (sessions,
 # plugins, the herdr-managed hook) is machine-local state
 "~/.claude/hooks/tmux-agent-state.sh" = {}

@@ -33,10 +33,11 @@
 "flatpak:org.remmina.Remmina" = "latest"
 "flatpak:org.signal.Signal" = "latest"
 
-# ghostty's font-family (see .config/ghostty/config) is "GoMono Nerd Font" —
-# the Nerd Fonts–patched build of Go's own monospace typeface, not a
-# go-language tool. macOS gets it declaratively via brew-cask (see
-# config.macos.toml); no apt package exists for it on Linux (and ghostty
+# ghostty's font-family (see .config/ghostty/config) is "IntoneMono Nerd Font" —
+# the Nerd Fonts–patched build of Intel One Mono (renamed "Intone" because
+# the font's OFL license reserves the original name). macOS gets it
+# declaratively via brew-cask (see config.macos.toml); no apt package exists
+# for it on Linux (and ghostty
 # itself is deliberately manual-install here too, see config.toml's
 # [bootstrap.hooks.final] note), so this pulls the tarball straight from the
 # latest nerd-fonts release instead — .tar.xz over the .zip they also
@@ -47,11 +48,11 @@
 # accept the drift risk in exchange for one less thing to keep in sync
 [bootstrap.hooks.final]
 run = '''
-font_dir="$HOME/.local/share/fonts/GoMonoNerdFont"
+font_dir="$HOME/.local/share/fonts/IntoneMonoNerdFont"
 if [ ! -d "$font_dir" ] || [ -z "$(ls -A "$font_dir" 2>/dev/null)" ]; then
 	mkdir -p "$font_dir"
 	tmp_tar="$(mktemp)"
-	curl -fsSL "https://github.com/ryanoasis/nerd-fonts/releases/latest/download/Go-Mono.tar.xz" -o "$tmp_tar"
+	curl -fsSL "https://github.com/ryanoasis/nerd-fonts/releases/latest/download/IntelOneMono.tar.xz" -o "$tmp_tar"
 	tar -xJf "$tmp_tar" -C "$font_dir"
 	rm -f "$tmp_tar"
 	command -v fc-cache > /dev/null 2>&1 && fc-cache -f "$font_dir"
@@ -64,7 +65,7 @@ description = "flathub flatpak remote is configured"
 run = "flatpak remotes --columns=name | grep -qx flathub"
 hint = "flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo (see the prerequisite note at the top of config.aptitude.toml)"
 
-[doctor.checks.go-mono-nerd-font]
-description = "GoMono Nerd Font is installed for ghostty"
-run = "fc-list | grep -q 'GoMono Nerd Font'"
+[doctor.checks.intone-mono-nerd-font]
+description = "IntoneMono Nerd Font is installed for ghostty"
+run = "fc-list | grep -q 'IntoneMono Nerd Font'"
 hint = "re-run `mise bootstrap` - its [bootstrap.hooks.final] in config.aptitude.toml downloads it"
