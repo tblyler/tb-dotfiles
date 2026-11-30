@@ -10,3 +10,8 @@
 # recovery shell, GUI launchers with a stripped PATH) — the mise-managed
 # `neovim` in [tools] (config.toml) takes precedence whenever mise is activated
 "apt:neovim" = "latest"
+
+[tools]
+# forgejo-cli (`fj`) only publishes linux tarballs on codeberg (no macOS
+# build) — on a mac use "cargo:forgejo-cli" instead, which compiles it
+"forgejo:forgejo-contrib/forgejo-cli" = "latest"
