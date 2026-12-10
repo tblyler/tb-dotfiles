@@ -26,26 +26,26 @@ url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/81776528
 provenance = "github-attestations"
 
 [[tools.atuin]]
-version = "18.26.0"
+version = "18.27.0"
 backend = "aqua:atuinsh/atuin"
 specifiers = ["latest"]
 
 [tools.atuin."platforms.linux-arm64"]
-checksum = "sha256:f357ccfa8990c7049f937c9f4fdf0b644720980c25145aeea07354c3102e2461"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/825289752"
+checksum = "sha256:58aa57e7cc66995be9d9d1df64162192235dfa56adf4e8eea81b044088cb7b1a"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/853082856"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.linux-x64"]
-checksum = "sha256:46c3881c3ed7e1d9e4172c0b291a51a15b8286747550602ad76195d4223a1508"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/825290095"
+checksum = "sha256:031920c173929dbefc55860813c84a8dc1cc49b5df92919951aae8d2755459bf"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/853083251"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.macos-arm64"]
-checksum = "sha256:d339516ed61ea550b0bfd3c5376f54d1b33a76aadaa3afb8485720b9abdd1c97"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.26.0/atuin-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/825289722"
+checksum = "sha256:a408a3fb974ef52e145bb849f839e6d77c5aa66ffea929f4248a9f382d508abe"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/853082808"
 provenance = "github-attestations"
 
 [[tools.awscli]]
@@ -58,7 +58,7 @@ checksum = "sha256:2e962fb09daa93fc89497c5bced4aa8259b007720390335c4583ebc13458a
 url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.43.5.zip"
 
 [tools.awscli."platforms.linux-x64"]
-checksum = "sha256:79708dd15abac523dbc878ee4354169651b35c3b7590794402ce9bfe01117606"
+checksum = "blake3:aec3fc4e1f2381bea0536a4cb4257d1e8a6afac9aea8c92f80b40f81c3580a36"
 url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.43.5.zip"
 
 [tools.awscli."platforms.macos-arm64"]
@@ -122,7 +122,6 @@ url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/8
 
 [tools.claude."platforms.linux-x64"]
 checksum = "sha256:524fc7cbeff59b7a862634f3aabe953f3597c8c381fab92e1ffaf06e149c483f"
-checksum_source = "mise-versions"
 url = "https://github.com/anthropics/claude-code/releases/download/v2.1.341/claude-linux-x64.tar.gz"
 url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/856635621"
 
@@ -305,24 +304,24 @@ url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwi
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388058"
 
 [[tools.glab]]
-version = "1.136.0"
+version = "1.137.0"
 backend = "gitlab:gitlab-org/cli"
 specifiers = ["latest"]
 
 [tools.glab."platforms.linux-arm64"]
-checksum = "sha256:bd3dfb355320f8841773e4639edc0126ecdbbbe16aec9650541cf63bf6f77990"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:ad6226b40d33b652085bbba1be0c2d51b7db4a179717a226ebc99d10ad741b43"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E137%2E0/glab_1%2E137%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64"]
-checksum = "sha256:e2fbfd86f1fd4387e43b65390cc4afaaae4b4c35c774c79c12fb1f5cf149d235"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:a2804c467dd78646793740aa429cc60655dd257f8e4c5cabbb3e91f5d1fa711b"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E137%2E0/glab_1%2E137%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-arm64"]
-checksum = "sha256:edca4800c8dca4443734f0c419fa9bce13efa7290c5d6a01d043f6806eb2f80f"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.136.0/downloads/glab_1.136.0_darwin_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E136%2E0/glab_1%2E136%2E0_darwin_arm64%2Etar%2Egz"
+checksum = "sha256:250bf86cb3ba839498b93bfbe7f98f7df6685de93476f07f78499f105d1d131c"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.137.0/downloads/glab_1.137.0_darwin_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E137%2E0/glab_1%2E137%2E0_darwin_arm64%2Etar%2Egz"
 
 [[tools.go]]
 version = "1.27.5"
@@ -347,26 +346,26 @@ backend = "go:github.com/jeffreyc/tag"
 specifiers = ["latest"]
 
 [[tools.golangci-lint]]
-version = "2.15.0"
+version = "2.16.0"
 backend = "aqua:golangci/golangci-lint"
 specifiers = ["latest"]
 
 [tools.golangci-lint."platforms.linux-arm64"]
-checksum = "sha256:b4d8f17068b35ee6060cc2f69a16fb48740d706fbba81661c318649c114a6998"
-url = "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/golangci/golangci-lint/releases/assets/647132775"
+checksum = "sha256:528fd13315d32c624407cbd1f8e0193cbb469c3911ff5c998fbc5a40091e1066"
+url = "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/golangci/golangci-lint/releases/assets/855358713"
 provenance = "github-attestations"
 
 [tools.golangci-lint."platforms.linux-x64"]
-checksum = "sha256:9b7fe6a6bf6334b98decf8d86b11415ea7889afdabdd1959fdce23af2a9ebcea"
-url = "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-linux-amd64.tar.gz"
-url_api = "https://api.github.com/repos/golangci/golangci-lint/releases/assets/647132535"
+checksum = "sha256:9bb2f6f4a1d527a30f4dbf185efcb6435e86578f3bef62eb0a476467ca15e758"
+url = "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-linux-amd64.tar.gz"
+url_api = "https://api.github.com/repos/golangci/golangci-lint/releases/assets/855358433"
 provenance = "github-attestations"
 
 [tools.golangci-lint."platforms.macos-arm64"]
-checksum = "sha256:d1e409481a8ca846c4bc97e781eb5cb1bd5c23353a0b3977a1cbda1b1b6447d5"
-url = "https://github.com/golangci/golangci-lint/releases/download/v2.15.0/golangci-lint-2.15.0-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/golangci/golangci-lint/releases/assets/647132534"
+checksum = "sha256:8f3104e0d219eab74e020263cc3b7a19f5b8868bbf4778ccce2eaaa86bfe5bcf"
+url = "https://github.com/golangci/golangci-lint/releases/download/v2.16.0/golangci-lint-2.16.0-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/golangci/golangci-lint/releases/assets/855358600"
 provenance = "github-attestations"
 
 [[tools.gron]]
@@ -489,8 +488,8 @@ checksum = "sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be
 url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
 
 [[tools."npm:ccusage"]]
-version = "20.1.2"
-aube = { path = "locks/npm-ccusage/20.1.2", digest = "sha256:c0865c2e71898bc01eab911ccd6fc21fce0a37be6ce1f2671749a2282d8bf8c6" }
+version = "20.1.3"
+aube = { path = "locks/npm-ccusage/20.1.3", digest = "sha256:b03753a992f23df3189e916740b81069b0979d5d64d6d346161b9bf4eba3dbbb" }
 backend = "npm:ccusage"
 specifiers = ["latest"]
 
@@ -572,7 +571,7 @@ url = "https://github.com/astral-sh/python-build-standalone/releases/download/20
 provenance = "github-attestations"
 
 [tools.python."platforms.linux-x64"]
-checksum = "sha256:c2c2993b2596ecab4aeee241a61d3aa52b0420782604b3dfac499c0aa8942323"
+checksum = "blake3:106016ceeb51b8180609543c9a87c16dd30e915fd984d6c8f7608bd9c556bbbd"
 url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261208/cpython-3.15.3+20261208-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 

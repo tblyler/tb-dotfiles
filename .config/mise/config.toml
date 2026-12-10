@@ -19,6 +19,9 @@ lockfile_platforms = ["linux-x64", "linux-arm64", "macos-arm64"]
 # just delays them; everything else keeps the cooldown
 minimum_release_age_excludes = ["claude"]
 
+[settings.self_update]
+auto = true
+
 [dotfiles]
 "~/.tmux.conf" = {}
 "~/.xinitrc" = {}
