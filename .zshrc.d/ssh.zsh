@@ -1,3 +1,7 @@
+if [[ "$SSH_AUTH_SOCK" == *com.apple.launchd* ]]; then
+	unset SSH_AUTH_SOCK
+fi
+
 SSH_ENV_CACHE="$HOME/.ssh/environment-$HOST"
 
 function _start_agent() {
@@ -39,7 +43,7 @@ function add_ssh_keys() {
 	done
 
 	if [[ ${#NEW_IDENTITIES} -gt 0 ]]; then
-		ssh-add ${^NEW_IDENTITIES}
+		ssh-add -t 8h ${^NEW_IDENTITIES}
 	fi
 }
 
