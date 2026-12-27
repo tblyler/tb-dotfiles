@@ -26,44 +26,44 @@ url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/81776528
 provenance = "github-attestations"
 
 [[tools.atuin]]
-version = "18.28.0"
+version = "18.29.0"
 backend = "aqua:atuinsh/atuin"
 specifiers = ["latest"]
 
 [tools.atuin."platforms.linux-arm64"]
-checksum = "sha256:a913dc6c1bc365b0de1f846908eb53a722ea81b2a9e7f326865a0e4d17af8430"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091527"
+checksum = "sha256:f173d4ee3200c43970c4e960815d6ecc408c3e2b6627a5605ae70f39073f7b35"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259541"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.linux-x64"]
-checksum = "sha256:666c459d10732bc675bb97c04b335bde3726702bc3a2108c78660cdd2f439f30"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091812"
+checksum = "sha256:5cfb3fdd75cbc5ca17c3d709381d67fc2dcc83f34234c957264dad0a15d3cca6"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259889"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.macos-arm64"]
-checksum = "sha256:5cd735f8522a202249b371707dab09bd78669c557fac6c31360878fe7a861c34"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/868091492"
+checksum = "sha256:229223e86a7fa265c168e644a17452a63c56aaad5bed6682ed47e43aaa595ffd"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259477"
 provenance = "github-attestations"
 
 [[tools.awscli]]
-version = "2.44.2"
+version = "2.44.8"
 backend = "aqua:aws/aws-cli"
 specifiers = ["latest"]
 
 [tools.awscli."platforms.linux-arm64"]
-checksum = "sha256:cdd0573ef9b806a0509739f8bf4a500c6b754bfcebe72e3fe96c504e4634d56e"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.2.zip"
+checksum = "sha256:6310548fa94e90bfa2a789495d841076a5997ae484ede67dca89c7e649a8e348"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.8.zip"
 
 [tools.awscli."platforms.linux-x64"]
-checksum = "blake3:5e79e58e680dd0c60a026197e8c8aa429d58735ec4b52d316cd854b1f421e147"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.2.zip"
+checksum = "sha256:26bcf80dd4a42ea441b4d0e6a993bc517814e4aa2af56d9b943996148cbeae32"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.8.zip"
 
 [tools.awscli."platforms.macos-arm64"]
-checksum = "sha256:196fd50389d71e8438d1a183e67ab7a30133bfebb1c3b74c6d494cdd8fa1b9de"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.2.pkg"
+checksum = "blake3:6e9c17c8b1429df6c563b63063b33b0b0cca8589c0150fbbc417cb083dc38532"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.8.pkg"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -110,26 +110,26 @@ url = "https://github.com/psf/black/releases/download/26.12.0/black_macos"
 url_api = "https://api.github.com/repos/psf/black/releases/assets/839333278"
 
 [[tools.claude]]
-version = "2.1.352"
+version = "2.1.358"
 backend = "aqua:anthropics/claude-code"
 specifiers = ["latest"]
 
 [tools.claude."platforms.linux-arm64"]
-checksum = "sha256:573af8c6775039b87d4ff9ef66b706f331618d170479ee3e1d13e6bc70678b64"
+checksum = "sha256:8c9d329420ad10ea5086dabec1edccaa18233c9fdcc76b61c575c499fcc23f97"
 checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/896363289"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/931989309"
 
 [tools.claude."platforms.linux-x64"]
-checksum = "sha256:b7f19fa54bf06e6dd93e8942d0448fe449c58d6cf10b81298a33a30e7074bc2c"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/896364932"
+checksum = "sha256:cbf003942505c24e9974011e5b06e8228db7fda790ec46d0853a9ddddd59a476"
+checksum_source = "mise-versions"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/931990168"
 
 [tools.claude."platforms.macos-arm64"]
-checksum = "sha256:6cd2481f05a932e8b8faf21b3da8bd38942ba89526b69357ed2ec0fef933d233"
-checksum_source = "mise-versions"
-url = "https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/896362155"
+checksum = "sha256:8e18217dee1a4890d9fac566072994e890bf50ce102fc1b87ed73d03b9b849e3"
+url = "https://github.com/anthropics/claude-code/releases/download/v2.1.358/claude-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/anthropics/claude-code/releases/assets/931987919"
 
 [[tools.ctop]]
 version = "0.7.7"
@@ -152,26 +152,26 @@ url = "https://github.com/bcicen/ctop/releases/download/v0.7.7/ctop-0.7.7-darwin
 url_api = "https://api.github.com/repos/bcicen/ctop/releases/assets/60241474"
 
 [[tools.delta]]
-version = "0.24.0"
+version = "0.25.0"
 backend = "aqua:dandavison/delta"
 specifiers = ["latest"]
 
 [tools.delta."platforms.linux-arm64"]
-checksum = "sha256:99ee3d12dc6fb5d3c13b6ffbef4f7f877dc98d3479e702afb82c5bf75c9ff736"
+checksum = "sha256:116f1fc17f8eb68a41c2fb80222b6a5ff6c864403b224b7da71eb98264df6db8"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/893067465"
+url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901664545"
 
 [tools.delta."platforms.linux-x64"]
-checksum = "sha256:2d0e5f71999ac1caf4ba8f4261426eebeba589bb9231d16b5c1fb5aefca4e861"
-url = "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/893066935"
+checksum = "sha256:a2d476b8091d655b8d4b5097935a01849938d16864548ac2cfd4191ebe240752"
+checksum_source = "mise-versions"
+url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901655507"
 
 [tools.delta."platforms.macos-arm64"]
-checksum = "sha256:c4ac5063c095bcd7981a217464db6a4204ebbf64a3363fb8f2d7b295e4e659ad"
-checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.24.0/delta-0.24.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/893064616"
+checksum = "sha256:a18a04a2f09b20851e56b51c7ef85aafe47a241fdd223b9e1936f3ba3f17d35d"
+url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901662897"
 
 [[tools.duckdb]]
 version = "2.0.1"
@@ -305,24 +305,24 @@ url = "https://github.com/git-lfs/git-lfs/releases/download/v3.8.1/git-lfs-darwi
 url_api = "https://api.github.com/repos/git-lfs/git-lfs/releases/assets/666388058"
 
 [[tools.glab]]
-version = "1.140.0"
+version = "1.141.0"
 backend = "gitlab:gitlab-org/cli"
 specifiers = ["latest"]
 
 [tools.glab."platforms.linux-arm64"]
-checksum = "sha256:1ba946e3599f9a32ffde4726c11aa9a24e7640ae80c6933a03e754e5600767b5"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_linux_arm64%2Etar%2Egz"
+checksum = "sha256:0ecd71faac5a744fbf0abd35224d2bda3a008f6211effd7190020c1f461d0e5e"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_linux_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_linux_arm64%2Etar%2Egz"
 
 [tools.glab."platforms.linux-x64"]
-checksum = "sha256:122d79b077a23cebe169e9fc529b2fb94dcb7591babf9dfd6ece0ef32ef12b3c"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_linux_amd64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_linux_amd64%2Etar%2Egz"
+checksum = "sha256:0147da1669cc0833533cc31d444294a9cac14577637eb181a327383c7a063893"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_linux_amd64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_linux_amd64%2Etar%2Egz"
 
 [tools.glab."platforms.macos-arm64"]
-checksum = "sha256:e463d3e3323ad8c6e47f9e912ed6d540dd1b847de68db8735511ab4105ab11da"
-url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.140.0/downloads/glab_1.140.0_darwin_arm64.tar.gz"
-url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E140%2E0/glab_1%2E140%2E0_darwin_arm64%2Etar%2Egz"
+checksum = "sha256:e2329708f9879a893ade8c74f77c5ad016f3699d8a10832d6d2cfe368c276a01"
+url = "https://gitlab.com/gitlab-org/cli/-/releases/v1.141.0/downloads/glab_1.141.0_darwin_arm64.tar.gz"
+url_api = "https://gitlab.com/api/v4/projects/gitlab-org%2Fcli/packages/generic/glab/1%2E141%2E0/glab_1%2E141%2E0_darwin_arm64%2Etar%2Egz"
 
 [[tools.go]]
 version = "1.27.5"
@@ -433,26 +433,26 @@ url_api = "https://api.github.com/repos/jqlang/jq/releases/assets/453012783"
 provenance = "github-attestations"
 
 [[tools.lazygit]]
-version = "0.68.0"
+version = "0.69.0"
 backend = "aqua:jesseduffield/lazygit"
 specifiers = ["latest"]
 
 [tools.lazygit."platforms.linux-arm64"]
-checksum = "sha256:13b33efd07da18bb72728c794aafbcd5a5f6dd21ad427a235e4edf161660ccce"
+checksum = "sha256:ab0770a6fc15f30642f0840b7fa36c50f718b153c4c1d5f81516249b8b3f6f93"
 checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635471"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940846174"
 
 [tools.lazygit."platforms.linux-x64"]
-checksum = "sha256:a6d8b2b1e193f5a51cd69d7f33009d38842e57740a38099deb0a2865cd7c58a4"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_linux_x86_64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635625"
+checksum = "sha256:d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108"
+checksum_source = "mise-versions"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_linux_x86_64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845985"
 
 [tools.lazygit."platforms.macos-arm64"]
-checksum = "sha256:fe9fec74347dd42eb82d89c85ad0cfc8182b127d64ab1abc10168ae5c810862e"
-checksum_source = "mise-versions"
-url = "https://github.com/jesseduffield/lazygit/releases/download/v0.68.0/lazygit_0.68.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/870635626"
+checksum = "sha256:244401b25c72483ca2dba9d82d0f1bcc966d8a9447416248e40fcfda02afd71c"
+url = "https://github.com/jesseduffield/lazygit/releases/download/v0.69.0/lazygit_0.69.0_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/jesseduffield/lazygit/releases/assets/940845890"
 
 [[tools.neovim]]
 version = "0.13.0"
@@ -472,93 +472,93 @@ checksum = "sha256:e7370c530d093f0e3091fb49a0251f541bfa2dcadc09f39acc78521e0f011
 url = "https://github.com/neovim/neovim/releases/download/v0.13.0/nvim-macos-arm64.tar.gz"
 
 [[tools.node]]
-version = "26.15.0"
+version = "26.15.1"
 backend = "core:node"
 specifiers = ["lts"]
 
 [tools.node."platforms.linux-arm64"]
-checksum = "sha256:7fee839b2ac4e5f1ed4cf56c2e484b317e9ca8e06b7829fa10ba465a98251e67"
-url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-arm64.tar.gz"
+checksum = "sha256:445cbe20f8dd106dabd470c81bcb0f7758684dac81dc2b68dffcb8af6de927b5"
+url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-arm64.tar.gz"
 
 [tools.node."platforms.linux-x64"]
-checksum = "sha256:a531f5c08156828506cb0db029ef0ed4c4411482a2961763bcb1408ff2dbc0c0"
-url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-linux-x64.tar.gz"
+checksum = "sha256:1866b4e5a0116e006cdffd40c32980429760613406df18fa5e8900efd0a662cd"
+url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.gz"
 
 [tools.node."platforms.macos-arm64"]
-checksum = "sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406"
-url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
+checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515"
+url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
 
 [[tools."npm:ccusage"]]
-version = "20.1.3"
-aube = { path = "locks/npm-ccusage/20.1.3", digest = "sha256:b03753a992f23df3189e916740b81069b0979d5d64d6d346161b9bf4eba3dbbb" }
+version = "20.1.4"
+aube = { path = "locks/npm-ccusage/20.1.4", digest = "sha256:7893357d1bc5de7a7c4c7e621881e3fa7edfd1fae56737e708254ab125addd4b" }
 backend = "npm:ccusage"
 specifiers = ["latest"]
 
 [[tools.opentofu]]
-version = "1.13.11"
+version = "1.13.13"
 backend = "aqua:opentofu/opentofu"
 specifiers = ["latest"]
 
 [tools.opentofu."platforms.linux-arm64"]
-checksum = "sha256:f161e2190a1b1c743748bc73acb2a0d9f139e01334d10fbf5213ced0cf7484aa"
+checksum = "sha256:379df860e3b0961bb78d25762a6ef2b670a461cf40df4da9684221b4d9625a8e"
 checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_arm64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/813177090"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922255874"
 
 [tools.opentofu."platforms.linux-x64"]
-checksum = "sha256:a1a6709a90d0e83a8ad8108df9a1aeec7e9d33127670e5a4ccbe244125a79e44"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_linux_amd64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/813176762"
+checksum = "sha256:a3abfbe70027d0fe860b3c47d8fb4cdc7c306a74cc7ffaf1761cd7a99234088f"
+checksum_source = "mise-versions"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922254670"
 
 [tools.opentofu."platforms.macos-arm64"]
-checksum = "sha256:c8ee182ccaef2385133724d5267143aa209908f959abfa90be327348f21d9c4e"
-checksum_source = "mise-versions"
-url = "https://github.com/opentofu/opentofu/releases/download/v1.13.11/tofu_1.13.11_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/813176181"
+checksum = "sha256:adc367bc4250e6654d937750c45c9d07eab312ada42dabbb9c5d52faaa0e1268"
+url = "https://github.com/opentofu/opentofu/releases/download/v1.13.13/tofu_1.13.13_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/opentofu/opentofu/releases/assets/922252302"
 
 [[tools.pi]]
-version = "1.10.0"
+version = "1.12.0"
 backend = "aqua:earendil-works/pi"
 specifiers = ["latest"]
 
 [tools.pi."platforms.linux-arm64"]
-checksum = "sha256:8a481b3a167f8442813e2263b1f6025a99480ac39b1d02f841b4627a8b2aaaba"
+checksum = "sha256:5c3c02ebf6df79153b7dba9642b57f42868e00bc6439f43c258b80bb6ac270b7"
 checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551057"
+url = "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/942113488"
 
 [tools.pi."platforms.linux-x64"]
-checksum = "sha256:9d3ab63c88f9974b74526b206592f50b2ef6e5858a5016d174a0234b28a6bd82"
-url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551058"
+checksum = "sha256:993e539ef8b49a0b90e6ea2bf343521af1f340917e4bbeef66c30b71711a0966"
+checksum_source = "mise-versions"
+url = "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/942113489"
 
 [tools.pi."platforms.macos-arm64"]
-checksum = "sha256:f62b267c3f5a47b5cf2c560f883b599f530be1729e5a33b4df4769e9b32b1f8f"
-checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551054"
+checksum = "sha256:fbf4a8baf545d3f020c75f69bc4a4222ccad5c30a526c17d54716d7c7069f208"
+url = "https://github.com/earendil-works/pi/releases/download/v1.12.0/pi-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/942113483"
 
 [[tools.pnpm]]
-version = "12.29.0"
+version = "12.31.0"
 backend = "aqua:pnpm/pnpm"
 specifiers = ["latest"]
 
 [tools.pnpm."platforms.linux-arm64"]
-checksum = "sha256:62da1af9a1f23233c9871b5501cfc5ba380d985f9e584018871314d7359780e2"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/857795066"
+checksum = "sha256:5bc2b54b4840527a9490445953c73c15613042f90a17a046aa80d01ea7677327"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693180"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.linux-x64"]
-checksum = "sha256:a53b536f534d100d1b1d7e7409495910bd52b2014a73156ae1dd463db8b61eaf"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/857795063"
+checksum = "sha256:d944b01e5fd762fef32b70e8ffcfbf52ff59d3c4d68f3c0b0122a4d24ca07c6a"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693412"
 provenance = "github-attestations"
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:4718bb2908ac21ceab16abc4d9d075d9ef4c4998982e95b334846f9386381a52"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/857795071"
+checksum = "sha256:c8163d4856716a7bd40c0048901d6203e139da62bc113339182fdfdeed9270f9"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693178"
 provenance = "github-attestations"
 
 [[tools.python]]
@@ -649,26 +649,26 @@ url = "https://github.com/rtk-ai/rtk/releases/download/v1.4.0/rtk-aarch64-apple-
 url_api = "https://api.github.com/repos/rtk-ai/rtk/releases/assets/889513698"
 
 [[tools.ruff]]
-version = "0.17.7"
+version = "0.17.8"
 backend = "aqua:astral-sh/ruff"
 specifiers = ["latest"]
 
 [tools.ruff."platforms.linux-arm64"]
-checksum = "sha256:e89128ab7eee13d3d641b40098146ad7d4171f70bbb11a358838dc019a9dede3"
-url = "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/861229926"
+checksum = "sha256:331d7d3e4a1c2f2faf54336f796c5b77f31befd57fab370b9eeec02b29c46e19"
+url = "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/896881366"
 provenance = "github-attestations"
 
 [tools.ruff."platforms.linux-x64"]
-checksum = "sha256:1dedddb9cf7cf14b1e15192a5b8fc916a0fcab9517ada3a1a861f9cbcdd3a3cf"
-url = "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/861230388"
+checksum = "sha256:eb8f0373b712c82e328f85665d1db98ca3442c7e3a7bf6ba64bc9cbaaf94d5d5"
+url = "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/896881758"
 provenance = "github-attestations"
 
 [tools.ruff."platforms.macos-arm64"]
-checksum = "sha256:85eeaf4bebec0a151e030f923096612a2a4eb6b55c676a8842f407ad2fac5ccf"
-url = "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/861229879"
+checksum = "sha256:4a03725c823daa642e533db3a50b8d76b11149626ec39b0bcc1ad4b356704f5b"
+url = "https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/896881325"
 provenance = "github-attestations"
 
 [[tools.shellcheck]]
@@ -807,49 +807,49 @@ url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895251829"
 provenance = "github-attestations"
 
 [[tools.usage]]
-version = "7.6.0"
+version = "7.7.0"
 backend = "packslip:github.com/jdx/usage"
 specifiers = ["latest"]
 
 [tools.usage."platforms.linux-arm64"]
-checksum = "sha256:bcbea19bc49173ad76256a19bb0daecf359f50da3af4744595441a753e9c8880"
-url = "https://github.com/jdx/usage/releases/download/v7.6.0/usage-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:93f0e6ada569430a11e9a5a9be812968dc3ee78f00c41a2d0e8a6ae39a2b82b7"
+url = "https://github.com/jdx/usage/releases/download/v7.7.0/usage-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099", owner = "216188" }
 
 [tools.usage."platforms.linux-x64"]
-checksum = "sha256:52a3ccd6dc782c8a96dc16ee6984ff687f652f4f5467d5486dd4a2897a4f566b"
-url = "https://github.com/jdx/usage/releases/download/v7.6.0/usage-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:0f07db353ff24d79c76826f12ab6e9e46cb87fc38788de7d3f005dd68acfe2af"
+url = "https://github.com/jdx/usage/releases/download/v7.7.0/usage-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099", owner = "216188" }
 
 [tools.usage."platforms.macos-arm64"]
-checksum = "sha256:d6175430b426aa5c238dc330b97d3fcab6e5ea666d45387482b1fd8d297bb958"
-url = "https://github.com/jdx/usage/releases/download/v7.6.0/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:b18e2716adeae3a2ce0422fef00b5acc304ef1d963f0239548c83bce55e25147"
+url = "https://github.com/jdx/usage/releases/download/v7.7.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099", owner = "216188" }
 
 [[tools.uv]]
-version = "0.13.17"
+version = "0.14.0"
 backend = "aqua:astral-sh/uv"
 specifiers = ["latest"]
 
 [tools.uv."platforms.linux-arm64"]
-checksum = "sha256:2eefc2d3869caf3d37b709ac7c06b5edf41fedae286a0c0d98f62ee20f8980b4"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/892583295"
+checksum = "sha256:8c02faed8eca1fba99194a9ee56c4795ff78d894bb28559cc2898257d7a88fef"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/898257719"
 provenance = "github-attestations"
 
 [tools.uv."platforms.linux-x64"]
-checksum = "sha256:aed32e5d7f83da8d91dc5cd266791282eb2c4d0393ae825d26786d1cf72ac55c"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/892583713"
+checksum = "sha256:5ef099434875a9c9178db4c6d058b829f9b0619aaf9258ee38dec848acc216b9"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/898258101"
 provenance = "github-attestations"
 
 [tools.uv."platforms.macos-arm64"]
-checksum = "sha256:12d7e5283a4107716389940d8b7b9eff3e5e8152edf3cf51b26d3a7b6736b4ab"
-url = "https://github.com/astral-sh/uv/releases/download/0.13.17/uv-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/892583241"
+checksum = "sha256:9f29a3f22aff771cb5695eb5e3f77e359177e6d09ea0278b0aa3928ec6b63fb1"
+url = "https://github.com/astral-sh/uv/releases/download/0.14.0/uv-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/uv/releases/assets/898257654"
 provenance = "github-attestations"
 
 [[tools.yq]]
