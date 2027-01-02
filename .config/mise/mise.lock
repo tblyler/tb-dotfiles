@@ -26,44 +26,44 @@ url_api = "https://api.github.com/repos/FiloSottile/age/releases/assets/81776528
 provenance = "github-attestations"
 
 [[tools.atuin]]
-version = "18.29.0"
+version = "18.30.1"
 backend = "aqua:atuinsh/atuin"
 specifiers = ["latest"]
 
 [tools.atuin."platforms.linux-arm64"]
-checksum = "sha256:f173d4ee3200c43970c4e960815d6ecc408c3e2b6627a5605ae70f39073f7b35"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259541"
+checksum = "sha256:c25e2dda8f94cfa69a1d062402dc749c352d9b0c66937299343eb869c762aa28"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/976366453"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.linux-x64"]
-checksum = "sha256:5cfb3fdd75cbc5ca17c3d709381d67fc2dcc83f34234c957264dad0a15d3cca6"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259889"
+checksum = "sha256:b6b56072e619bac890e3b133d971e9bd0093f6ad393251ffe0d403bc12d01b94"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/976367640"
 provenance = "github-attestations"
 
 [tools.atuin."platforms.macos-arm64"]
-checksum = "sha256:229223e86a7fa265c168e644a17452a63c56aaad5bed6682ed47e43aaa595ffd"
-url = "https://github.com/atuinsh/atuin/releases/download/v18.29.0/atuin-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/899259477"
+checksum = "sha256:b551aa79827cde6935feebc3b55d57a9b71dabd472f128685d8065899f7a5088"
+url = "https://github.com/atuinsh/atuin/releases/download/v18.30.1/atuin-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/atuinsh/atuin/releases/assets/976366393"
 provenance = "github-attestations"
 
 [[tools.awscli]]
-version = "2.44.9"
+version = "2.44.11"
 backend = "aqua:aws/aws-cli"
 specifiers = ["latest"]
 
 [tools.awscli."platforms.linux-arm64"]
-checksum = "sha256:f00874927d78921320ca282a988ded2e776d176d26ba8f433cd3b2937690652f"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.9.zip"
+checksum = "sha256:663700dbba5c4ec99927bf5b05e136d57f58914f5cf19df19837a0b567d5064b"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-aarch64-2.44.11.zip"
 
 [tools.awscli."platforms.linux-x64"]
-checksum = "sha256:a3284927f97774184de34af867452165dcd6382fdfce8a01fb9759acfbad08b7"
-url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.9.zip"
+checksum = "sha256:0a301c0340efc9c099938a41205bd11c29df8e130716497551e6d69a0c41ff4b"
+url = "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.44.11.zip"
 
 [tools.awscli."platforms.macos-arm64"]
-checksum = "blake3:6c9488b31cfafdb5de28a05f48d6b2e5711a6302fcc22cf18d1bc72356a93846"
-url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.9.pkg"
+checksum = "blake3:571100acb5e7c2e8843d635b0003881027b15a7d892da197cc70d7a3e7e6038c"
+url = "https://awscli.amazonaws.com/AWSCLIV2-2.44.11.pkg"
 
 [[tools.bat]]
 version = "0.27.0"
@@ -152,26 +152,26 @@ url = "https://github.com/bcicen/ctop/releases/download/v0.7.7/ctop-0.7.7-darwin
 url_api = "https://api.github.com/repos/bcicen/ctop/releases/assets/60241474"
 
 [[tools.delta]]
-version = "0.25.0"
+version = "0.26.3"
 backend = "aqua:dandavison/delta"
 specifiers = ["latest"]
 
 [tools.delta."platforms.linux-arm64"]
-checksum = "sha256:116f1fc17f8eb68a41c2fb80222b6a5ff6c864403b224b7da71eb98264df6db8"
+checksum = "sha256:55cb094e98d559d1449475dd9309d92e5f24abc1762dcf6e7cc8ea718ec96da1"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901664545"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969952272"
 
 [tools.delta."platforms.linux-x64"]
-checksum = "sha256:a2d476b8091d655b8d4b5097935a01849938d16864548ac2cfd4191ebe240752"
+checksum = "sha256:ed6731aac082ff1007f884aba210a71a846bd2b94e31ddba6d2f7ead9008b916"
 checksum_source = "mise-versions"
-url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901655507"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947457"
 
 [tools.delta."platforms.macos-arm64"]
-checksum = "sha256:a18a04a2f09b20851e56b51c7ef85aafe47a241fdd223b9e1936f3ba3f17d35d"
-url = "https://github.com/dandavison/delta/releases/download/0.25.0/delta-0.25.0-aarch64-apple-darwin.tar.gz"
-url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/901662897"
+checksum = "sha256:1b054def8f4fd734720751810576e6f283e8160d352ba12a620ced87c608eecd"
+url = "https://github.com/dandavison/delta/releases/download/0.26.3/delta-0.26.3-aarch64-apple-darwin.tar.gz"
+url_api = "https://api.github.com/repos/dandavison/delta/releases/assets/969947955"
 
 [[tools.duckdb]]
 version = "2.0.1"
@@ -489,8 +489,8 @@ checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6
 url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
 
 [[tools."npm:ccusage"]]
-version = "20.1.5"
-aube = { path = "locks/npm-ccusage/20.1.5", digest = "sha256:13aa937850a08e63a24120fdb5b67a0f9c138d997b61cab13bfd61847f8d749a" }
+version = "20.1.8"
+aube = { path = "locks/npm-ccusage/20.1.8", digest = "sha256:ed2e7ddf9c8ec3de7d1991dfd38c19e11af7ad1d8856140f75541ea177b2bf21" }
 backend = "npm:ccusage"
 specifiers = ["latest"]
 
@@ -807,25 +807,25 @@ url_api = "https://api.github.com/repos/astral-sh/ty/releases/assets/895251829"
 provenance = "github-attestations"
 
 [[tools.usage]]
-version = "7.8.0"
+version = "8.0.0"
 backend = "packslip:github.com/jdx/usage"
 specifiers = ["latest"]
 
 [tools.usage."platforms.linux-arm64"]
-checksum = "sha256:859abde809565d648568b1f5157886e7c79e41e547fb428771bfdb0548ef1d72"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-aarch64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:5ff64c58b8bc896dfb4248ebb57449097f6941298aa5b0186f0692d3d31bcb82"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-aarch64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099", owner = "216188" }
 
 [tools.usage."platforms.linux-x64"]
-checksum = "sha256:97b075ec81689095b98e5235d4514bba7537df8bcb0977fbe1a9c3aa42877b51"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-x86_64-unknown-linux-gnu.tar.gz"
+checksum = "sha256:00c39b500b231f646ffd02948bed01c1e30f920127c57af08690c3fa92bc034c"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-x86_64-unknown-linux-gnu.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099", owner = "216188" }
 
 [tools.usage."platforms.macos-arm64"]
-checksum = "sha256:a466b6ee8c69b23f15b1dfba0dbe83259cd47ef1d99671d2fcf45036a6d895f6"
-url = "https://github.com/jdx/usage/releases/download/v7.8.0/usage-universal-apple-darwin.tar.gz"
+checksum = "sha256:a6161974b3ce4a0d105434237b2ccb1c814fda12ed05df0b31dca43ef7452ae1"
+url = "https://github.com/jdx/usage/releases/download/v8.0.0/usage-universal-apple-darwin.tar.gz"
 signer = "sigstore-oidc:https://github.com/jdx/usage/.github/workflows/publish-cli.yml"
 repository_ids = { repository = "677629099", owner = "216188" }
 
