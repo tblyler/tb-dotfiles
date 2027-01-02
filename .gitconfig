@@ -4,6 +4,9 @@
         defaultBranch = main
 [gpg]
 	format = ssh
+[gpg "ssh"]
+	# reloads an expired signing key into ssh-agent for 8h before signing
+	program = ~/.dotfiles/bin/git-ssh-sign
 [filter "lfs"]
 	clean = git-lfs clean -- %f
 	smudge = git-lfs smudge -- %f
