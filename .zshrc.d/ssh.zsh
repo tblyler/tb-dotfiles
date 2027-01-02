@@ -29,22 +29,5 @@ function _check_ssh_agent_connectivity() {
 	fi
 }
 
-function add_ssh_keys() {
-	declare -a NEW_IDENTITIES
-
-	SSH_AGENT_IDENTITIES="$(ssh-add -l || true)"
-	2>/dev/null for IDENTITY_FILE in ~/.ssh/id_*~*.pub; do
-		if [[ "$SSH_AGENT_IDENTITIES" != *"$(ssh-keygen -lf "$IDENTITY_FILE")"* ]]; then
-			# skip _sk keys on MacOS for now
-			if ! [[ "$OSTYPE" =~ ^darwin ]] || ! [[ "$IDENTITY_FILE" =~ _sk$ ]]; then
-				NEW_IDENTITIES+=("$IDENTITY_FILE")
-			fi
-		fi
-	done
-
-	if [[ ${#NEW_IDENTITIES} -gt 0 ]]; then
-		ssh-add -t 8h ${^NEW_IDENTITIES}
-	fi
-}
-
-_start_agent && add_ssh_keys
+# keys are loaded on first use by AddKeysToAgent, see ~/.dotfiles/.ssh/config.shared
+_start_agent
